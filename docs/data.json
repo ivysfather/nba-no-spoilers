@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:16:22+00:00",
+ "updated": "2026-11-29T21:41:58+00:00",
  "games": [
   {
    "id": "401909326",
@@ -309,7 +309,7 @@
    "id": "401910054",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T20:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Cleveland Cavaliers",
     "nick": "Cavaliers",
@@ -328,7 +328,7 @@
    "id": "401910051",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T21:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Memphis Grizzlies",
     "nick": "Grizzlies",
@@ -347,7 +347,7 @@
    "id": "401910052",
    "date": "2026-11-29",
    "tipoff": "2026-11-29T21:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "San Antonio Spurs",
     "nick": "Spurs",
