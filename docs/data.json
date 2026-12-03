@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:00:00+00:00",
+ "updated": "2026-12-03T03:25:06+00:00",
  "games": [
   {
    "id": "401910054",
@@ -493,7 +493,7 @@
     "abbr": "MEM",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
    },
-   "video": null
+   "video": "cds87wqbHKs"
   },
   {
    "id": "401910077",
@@ -556,7 +556,7 @@
    "id": "401910080",
    "date": "2026-12-02",
    "tipoff": "2026-12-03T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Milwaukee Bucks",
     "nick": "Bucks",
