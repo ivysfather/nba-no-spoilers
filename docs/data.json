@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:24:43+00:00",
+ "updated": "2026-12-04T03:20:03+00:00",
  "games": [
   {
    "id": "401910061",
@@ -499,7 +499,7 @@
    "id": "401910086",
    "date": "2026-12-03",
    "tipoff": "2026-12-04T00:30Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Miami Heat",
     "nick": "Heat",
@@ -518,7 +518,7 @@
    "id": "401910087",
    "date": "2026-12-03",
    "tipoff": "2026-12-04T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Chicago Bulls",
     "nick": "Bulls",
@@ -537,7 +537,7 @@
    "id": "401910089",
    "date": "2026-12-03",
    "tipoff": "2026-12-04T03:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Portland Trail Blazers",
     "nick": "Trail Blazers",
