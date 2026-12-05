@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:54:06+00:00",
+ "updated": "2026-12-05T03:28:03+00:00",
  "games": [
   {
    "id": "401910068",
@@ -423,7 +423,7 @@
    "id": "401909450",
    "date": "2026-12-04",
    "tipoff": "2026-12-05T00:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Atlanta Hawks",
     "nick": "Hawks",
@@ -436,13 +436,13 @@
     "abbr": "PHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
    },
-   "video": null
+   "video": "SCF76xCucnw"
   },
   {
    "id": "401909451",
    "date": "2026-12-04",
    "tipoff": "2026-12-05T02:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Dallas Mavericks",
     "nick": "Mavericks",
