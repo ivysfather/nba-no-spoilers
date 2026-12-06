@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:22:56+00:00",
+ "updated": "2026-12-06T03:05:20+00:00",
  "games": [
   {
    "id": "401910076",
@@ -309,7 +309,7 @@
    "id": "401909452",
    "date": "2026-12-05",
    "tipoff": "2026-12-06T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Detroit Pistons",
     "nick": "Pistons",
