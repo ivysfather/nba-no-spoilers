@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:05:20+00:00",
+ "updated": "2026-12-06T03:45:05+00:00",
  "games": [
   {
    "id": "401910076",
@@ -309,7 +309,7 @@
    "id": "401909452",
    "date": "2026-12-05",
    "tipoff": "2026-12-06T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Detroit Pistons",
     "nick": "Pistons",
@@ -322,13 +322,13 @@
     "abbr": "BOS",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
    },
-   "video": null
+   "video": "QL81vbAkgUE"
   },
   {
    "id": "401909453",
    "date": "2026-12-05",
    "tipoff": "2026-12-06T03:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Portland Trail Blazers",
     "nick": "Trail Blazers",
