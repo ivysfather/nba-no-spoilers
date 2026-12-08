@@ -1,44 +1,6 @@
 {
- "updated": "2026-12-08T04:58:56+00:00",
+ "updated": "2026-12-08T07:28:10+00:00",
  "games": [
-  {
-   "id": "401909450",
-   "date": "2026-12-04",
-   "tipoff": "2026-12-05T00:00Z",
-   "state": "post",
-   "home": {
-    "name": "Atlanta Hawks",
-    "nick": "Hawks",
-    "abbr": "ATL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
-   },
-   "away": {
-    "name": "Philadelphia 76ers",
-    "nick": "76ers",
-    "abbr": "PHI",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
-   },
-   "video": "SCF76xCucnw"
-  },
-  {
-   "id": "401909451",
-   "date": "2026-12-04",
-   "tipoff": "2026-12-05T02:30Z",
-   "state": "post",
-   "home": {
-    "name": "Dallas Mavericks",
-    "nick": "Mavericks",
-    "abbr": "DAL",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png"
-   },
-   "away": {
-    "name": "San Antonio Spurs",
-    "nick": "Spurs",
-    "abbr": "SA",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
-   },
-   "video": "TYSfC6VP8pY"
-  },
   {
    "id": "401909452",
    "date": "2026-12-05",
