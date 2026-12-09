@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:10:21+00:00",
+ "updated": "2026-12-09T03:41:02+00:00",
  "games": [
   {
    "id": "401909452",
@@ -252,7 +252,7 @@
    "id": "401937079",
    "date": "2026-12-08",
    "tipoff": "2026-12-09T00:00Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Atlanta Hawks",
     "nick": "Hawks",
@@ -265,13 +265,13 @@
     "abbr": "BOS",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png"
    },
-   "video": null
+   "video": "LUpPp9SEkzw"
   },
   {
    "id": "401937080",
    "date": "2026-12-08",
    "tipoff": "2026-12-09T02:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Memphis Grizzlies",
     "nick": "Grizzlies",
