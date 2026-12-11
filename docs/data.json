@@ -1,82 +1,6 @@
 {
- "updated": "2026-12-11T01:29:35+00:00",
+ "updated": "2026-12-11T11:27:38+00:00",
  "games": [
-  {
-   "id": "401937103",
-   "date": "2026-12-07",
-   "tipoff": "2026-12-08T00:00Z",
-   "state": "post",
-   "home": {
-    "name": "Indiana Pacers",
-    "nick": "Pacers",
-    "abbr": "IND",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
-   },
-   "away": {
-    "name": "Miami Heat",
-    "nick": "Heat",
-    "abbr": "MIA",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
-   },
-   "video": "aujeUtBgEOM"
-  },
-  {
-   "id": "401937104",
-   "date": "2026-12-07",
-   "tipoff": "2026-12-08T00:30Z",
-   "state": "post",
-   "home": {
-    "name": "Toronto Raptors",
-    "nick": "Raptors",
-    "abbr": "TOR",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
-   },
-   "away": {
-    "name": "Charlotte Hornets",
-    "nick": "Hornets",
-    "abbr": "CHA",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
-   },
-   "video": "C8qBCZ_SDSw"
-  },
-  {
-   "id": "401937105",
-   "date": "2026-12-07",
-   "tipoff": "2026-12-08T01:00Z",
-   "state": "post",
-   "home": {
-    "name": "Chicago Bulls",
-    "nick": "Bulls",
-    "abbr": "CHI",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
-   },
-   "away": {
-    "name": "Brooklyn Nets",
-    "nick": "Nets",
-    "abbr": "BKN",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png"
-   },
-   "video": "oG8i4mUIo0E"
-  },
-  {
-   "id": "401937106",
-   "date": "2026-12-07",
-   "tipoff": "2026-12-08T01:00Z",
-   "state": "post",
-   "home": {
-    "name": "New Orleans Pelicans",
-    "nick": "Pelicans",
-    "abbr": "NO",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
-   },
-   "away": {
-    "name": "Golden State Warriors",
-    "nick": "Warriors",
-    "abbr": "GS",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
-   },
-   "video": "-eWCVPCchu4"
-  },
   {
    "id": "401937079",
    "date": "2026-12-08",
@@ -119,7 +43,7 @@
    "id": "401937107",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Charlotte Hornets",
     "nick": "Hornets",
@@ -132,13 +56,13 @@
     "abbr": "NY",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
    },
-   "video": null
+   "video": "vCaaOYT5Ens"
   },
   {
    "id": "401937108",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Orlando Magic",
     "nick": "Magic",
@@ -151,13 +75,13 @@
     "abbr": "CHI",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png"
    },
-   "video": null
+   "video": "_Doj7-ojwno"
   },
   {
    "id": "401937109",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Washington Wizards",
     "nick": "Wizards",
@@ -170,13 +94,13 @@
     "abbr": "IND",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png"
    },
-   "video": null
+   "video": "yrmXf4RrzUw"
   },
   {
    "id": "401938680",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Philadelphia 76ers",
     "nick": "76ers",
@@ -189,13 +113,13 @@
     "abbr": "DET",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png"
    },
-   "video": null
+   "video": "i_-T5_AfU3U"
   },
   {
    "id": "401937110",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Brooklyn Nets",
     "nick": "Nets",
@@ -208,13 +132,13 @@
     "abbr": "NO",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png"
    },
-   "video": null
+   "video": "CiwVcF4_L8k"
   },
   {
    "id": "401937111",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Miami Heat",
     "nick": "Heat",
@@ -227,13 +151,13 @@
     "abbr": "CLE",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
    },
-   "video": null
+   "video": "T521Kj0K_ww"
   },
   {
    "id": "401937112",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Milwaukee Bucks",
     "nick": "Bucks",
@@ -246,13 +170,13 @@
     "abbr": "TOR",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png"
    },
-   "video": null
+   "video": "7ElEx9szLL4"
   },
   {
    "id": "401938765",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Dallas Mavericks",
     "nick": "Mavericks",
@@ -265,13 +189,13 @@
     "abbr": "POR",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
    },
-   "video": null
+   "video": "3hSeWoLDTsw"
   },
   {
    "id": "401937113",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T02:00Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Phoenix Suns",
     "nick": "Suns",
@@ -284,13 +208,13 @@
     "abbr": "OKC",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
    },
-   "video": null
+   "video": "lHig3WTF0DQ"
   },
   {
    "id": "401937114",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T03:00Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Golden State Warriors",
     "nick": "Warriors",
@@ -303,13 +227,13 @@
     "abbr": "DEN",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
    },
-   "video": null
+   "video": "sNijGhYgbok"
   },
   {
    "id": "401937115",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T03:00Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Los Angeles Lakers",
     "nick": "Lakers",
@@ -322,13 +246,13 @@
     "abbr": "UTAH",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
    },
-   "video": null
+   "video": "rwN_i_QiB3o"
   },
   {
    "id": "401937116",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T03:00Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Sacramento Kings",
     "nick": "Kings",
@@ -341,13 +265,13 @@
     "abbr": "MIN",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
    },
-   "video": null
+   "video": "EB2mCxZVYLA"
   },
   {
    "id": "401937117",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T03:30Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "LA Clippers",
     "nick": "Clippers",
@@ -378,6 +302,158 @@
     "nick": "Spurs",
     "abbr": "SA",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910090",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-12T22:00Z",
+   "state": "pre",
+   "home": {
+    "name": "Memphis Grizzlies",
+    "nick": "Grizzlies",
+    "abbr": "MEM",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png"
+   },
+   "away": {
+    "name": "Milwaukee Bucks",
+    "nick": "Bucks",
+    "abbr": "MIL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910091",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-13T00:00Z",
+   "state": "pre",
+   "home": {
+    "name": "Washington Wizards",
+    "nick": "Wizards",
+    "abbr": "WSH",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png"
+   },
+   "away": {
+    "name": "Charlotte Hornets",
+    "nick": "Hornets",
+    "abbr": "CHA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910092",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-13T00:30Z",
+   "state": "pre",
+   "home": {
+    "name": "Philadelphia 76ers",
+    "nick": "76ers",
+    "abbr": "PHI",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png"
+   },
+   "away": {
+    "name": "Orlando Magic",
+    "nick": "Magic",
+    "abbr": "ORL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910093",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-13T01:00Z",
+   "state": "pre",
+   "home": {
+    "name": "Cleveland Cavaliers",
+    "nick": "Cavaliers",
+    "abbr": "CLE",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png"
+   },
+   "away": {
+    "name": "Golden State Warriors",
+    "nick": "Warriors",
+    "abbr": "GS",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910094",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-13T01:30Z",
+   "state": "pre",
+   "home": {
+    "name": "Miami Heat",
+    "nick": "Heat",
+    "abbr": "MIA",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
+   },
+   "away": {
+    "name": "New York Knicks",
+    "nick": "Knicks",
+    "abbr": "NY",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910095",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-13T02:00Z",
+   "state": "pre",
+   "home": {
+    "name": "Phoenix Suns",
+    "nick": "Suns",
+    "abbr": "PHX",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png"
+   },
+   "away": {
+    "name": "Minnesota Timberwolves",
+    "nick": "Timberwolves",
+    "abbr": "MIN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910096",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-13T02:30Z",
+   "state": "pre",
+   "home": {
+    "name": "Utah Jazz",
+    "nick": "Jazz",
+    "abbr": "UTAH",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png"
+   },
+   "away": {
+    "name": "Denver Nuggets",
+    "nick": "Nuggets",
+    "abbr": "DEN",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png"
+   },
+   "video": null
+  },
+  {
+   "id": "401910097",
+   "date": "2026-12-12",
+   "tipoff": "2026-12-13T03:00Z",
+   "state": "pre",
+   "home": {
+    "name": "Portland Trail Blazers",
+    "nick": "Trail Blazers",
+    "abbr": "POR",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
+   },
+   "away": {
+    "name": "Atlanta Hawks",
+    "nick": "Hawks",
+    "abbr": "ATL",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png"
    },
    "video": null
   }
