@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:08:08+00:00",
+ "updated": "2026-12-11T01:29:35+00:00",
  "games": [
   {
    "id": "401937103",
@@ -119,7 +119,7 @@
    "id": "401937107",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Charlotte Hornets",
     "nick": "Hornets",
@@ -138,7 +138,7 @@
    "id": "401937108",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Orlando Magic",
     "nick": "Magic",
@@ -157,7 +157,7 @@
    "id": "401937109",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Washington Wizards",
     "nick": "Wizards",
@@ -176,7 +176,7 @@
    "id": "401938680",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Philadelphia 76ers",
     "nick": "76ers",
@@ -195,7 +195,7 @@
    "id": "401937110",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Brooklyn Nets",
     "nick": "Nets",
@@ -214,7 +214,7 @@
    "id": "401937111",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Miami Heat",
     "nick": "Heat",
@@ -233,7 +233,7 @@
    "id": "401937112",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Milwaukee Bucks",
     "nick": "Bucks",
@@ -252,7 +252,7 @@
    "id": "401938765",
    "date": "2026-12-10",
    "tipoff": "2026-12-11T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Dallas Mavericks",
     "nick": "Mavericks",
