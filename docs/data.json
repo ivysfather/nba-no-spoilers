@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:25:37+00:00",
+ "updated": "2026-12-13T01:58:26+00:00",
  "games": [
   {
    "id": "401937107",
@@ -271,7 +271,7 @@
    "id": "401910090",
    "date": "2026-12-12",
    "tipoff": "2026-12-12T22:00Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Memphis Grizzlies",
     "nick": "Grizzlies",
@@ -284,13 +284,13 @@
     "abbr": "MIL",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png"
    },
-   "video": null
+   "video": "2p44Oxd2Mfc"
   },
   {
    "id": "401910091",
    "date": "2026-12-12",
    "tipoff": "2026-12-13T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Washington Wizards",
     "nick": "Wizards",
@@ -309,7 +309,7 @@
    "id": "401910092",
    "date": "2026-12-12",
    "tipoff": "2026-12-13T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Philadelphia 76ers",
     "nick": "76ers",
@@ -328,7 +328,7 @@
    "id": "401910093",
    "date": "2026-12-12",
    "tipoff": "2026-12-13T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Cleveland Cavaliers",
     "nick": "Cavaliers",
@@ -347,7 +347,7 @@
    "id": "401910094",
    "date": "2026-12-12",
    "tipoff": "2026-12-13T01:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Miami Heat",
     "nick": "Heat",
