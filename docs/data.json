@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:04:15+00:00",
+ "updated": "2026-12-16T02:14:01+00:00",
  "games": [
   {
    "id": "401910090",
@@ -480,7 +480,7 @@
    "id": "401910115",
    "date": "2026-12-15",
    "tipoff": "2026-12-16T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Cleveland Cavaliers",
     "nick": "Cavaliers",
