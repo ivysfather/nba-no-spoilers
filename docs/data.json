@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:20:06+00:00",
+ "updated": "2026-12-17T03:45:02+00:00",
  "games": [
   {
    "id": "401910098",
@@ -493,13 +493,13 @@
     "abbr": "SA",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
    },
-   "video": null
+   "video": "JTYdvfEue0s"
   },
   {
    "id": "401910124",
    "date": "2026-12-16",
    "tipoff": "2026-12-17T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Chicago Bulls",
     "nick": "Bulls",
@@ -518,7 +518,7 @@
    "id": "401910125",
    "date": "2026-12-16",
    "tipoff": "2026-12-17T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Memphis Grizzlies",
     "nick": "Grizzlies",
@@ -556,7 +556,7 @@
    "id": "401910127",
    "date": "2026-12-16",
    "tipoff": "2026-12-17T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Oklahoma City Thunder",
     "nick": "Thunder",
