@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:59:07+00:00",
+ "updated": "2026-12-18T01:17:42+00:00",
  "games": [
   {
    "id": "401910104",
@@ -499,7 +499,7 @@
    "id": "401910130",
    "date": "2026-12-17",
    "tipoff": "2026-12-18T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Indiana Pacers",
     "nick": "Pacers",
@@ -518,7 +518,7 @@
    "id": "401910131",
    "date": "2026-12-17",
    "tipoff": "2026-12-18T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Philadelphia 76ers",
     "nick": "76ers",
