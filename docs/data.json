@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:29:05+00:00",
+ "updated": "2026-12-19T01:04:16+00:00",
  "games": [
   {
    "id": "401910115",
@@ -347,7 +347,7 @@
    "id": "401910133",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Charlotte Hornets",
     "nick": "Hornets",
@@ -366,7 +366,7 @@
    "id": "401910135",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Washington Wizards",
     "nick": "Wizards",
@@ -385,7 +385,7 @@
    "id": "401910139",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Toronto Raptors",
     "nick": "Raptors",
@@ -404,7 +404,7 @@
    "id": "401910136",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Boston Celtics",
     "nick": "Celtics",
@@ -423,7 +423,7 @@
    "id": "401910137",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Brooklyn Nets",
     "nick": "Nets",
@@ -442,7 +442,7 @@
    "id": "401910138",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Detroit Pistons",
     "nick": "Pistons",
