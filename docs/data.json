@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:00:11+00:00",
+ "updated": "2026-12-19T03:20:20+00:00",
  "games": [
   {
    "id": "401910115",
@@ -379,7 +379,7 @@
     "abbr": "NY",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png"
    },
-   "video": null
+   "video": "eQi3s6WRvfQ"
   },
   {
    "id": "401910139",
@@ -423,7 +423,7 @@
    "id": "401910137",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Brooklyn Nets",
     "nick": "Nets",
@@ -442,7 +442,7 @@
    "id": "401910138",
    "date": "2026-12-18",
    "tipoff": "2026-12-19T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Detroit Pistons",
     "nick": "Pistons",
