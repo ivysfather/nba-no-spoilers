@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:58:25+00:00",
+ "updated": "2026-12-20T00:35:50+00:00",
  "games": [
   {
    "id": "401910117",
@@ -537,7 +537,7 @@
    "id": "401910145",
    "date": "2026-12-19",
    "tipoff": "2026-12-19T23:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Charlotte Hornets",
     "nick": "Hornets",
@@ -556,7 +556,7 @@
    "id": "401910146",
    "date": "2026-12-19",
    "tipoff": "2026-12-20T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Atlanta Hawks",
     "nick": "Hawks",
