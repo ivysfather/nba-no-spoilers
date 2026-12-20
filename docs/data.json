@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:35:50+00:00",
+ "updated": "2026-12-20T02:40:09+00:00",
  "games": [
   {
    "id": "401910117",
@@ -537,7 +537,7 @@
    "id": "401910145",
    "date": "2026-12-19",
    "tipoff": "2026-12-19T23:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Charlotte Hornets",
     "nick": "Hornets",
@@ -550,13 +550,13 @@
     "abbr": "POR",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
    },
-   "video": null
+   "video": "H4KvZtaFKVQ"
   },
   {
    "id": "401910146",
    "date": "2026-12-19",
    "tipoff": "2026-12-20T00:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Atlanta Hawks",
     "nick": "Hawks",
@@ -575,7 +575,7 @@
    "id": "401910147",
    "date": "2026-12-19",
    "tipoff": "2026-12-20T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Dallas Mavericks",
     "nick": "Mavericks",
@@ -594,7 +594,7 @@
    "id": "401910148",
    "date": "2026-12-19",
    "tipoff": "2026-12-20T02:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Denver Nuggets",
     "nick": "Nuggets",
