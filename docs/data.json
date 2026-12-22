@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:19:05+00:00",
+ "updated": "2026-12-22T03:45:03+00:00",
  "games": [
   {
    "id": "401910133",
@@ -569,7 +569,7 @@
     "abbr": "POR",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png"
    },
-   "video": null
+   "video": "vF6ytsYiwG0"
   },
   {
    "id": "401910163",
@@ -594,7 +594,7 @@
    "id": "401910164",
    "date": "2026-12-21",
    "tipoff": "2026-12-22T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Minnesota Timberwolves",
     "nick": "Timberwolves",
@@ -613,7 +613,7 @@
    "id": "401910165",
    "date": "2026-12-21",
    "tipoff": "2026-12-22T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "New Orleans Pelicans",
     "nick": "Pelicans",
@@ -632,7 +632,7 @@
    "id": "401910166",
    "date": "2026-12-21",
    "tipoff": "2026-12-22T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "San Antonio Spurs",
     "nick": "Spurs",
@@ -670,7 +670,7 @@
    "id": "401910168",
    "date": "2026-12-21",
    "tipoff": "2026-12-22T03:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "LA Clippers",
     "nick": "Clippers",
