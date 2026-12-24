@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:15:05+00:00",
+ "updated": "2026-12-24T03:30:11+00:00",
  "games": [
   {
    "id": "401910149",
@@ -499,7 +499,7 @@
    "id": "401910175",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Boston Celtics",
     "nick": "Celtics",
@@ -531,7 +531,7 @@
     "abbr": "SA",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
    },
-   "video": null
+   "video": "qUtu2Amm5Fs"
   },
   {
    "id": "401910177",
@@ -632,7 +632,7 @@
    "id": "401910182",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "New Orleans Pelicans",
     "nick": "Pelicans",
