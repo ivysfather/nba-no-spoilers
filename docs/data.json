@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:55:18+00:00",
+ "updated": "2026-12-24T06:15:26+00:00",
  "games": [
   {
    "id": "401910159",
@@ -518,7 +518,7 @@
    "id": "401910186",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T03:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "LA Clippers",
     "nick": "Clippers",
@@ -531,7 +531,7 @@
     "abbr": "GS",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png"
    },
-   "video": null
+   "video": "qCy6T-_Eytk"
   },
   {
    "id": "401909097",
