@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:13:53+00:00",
+ "updated": "2026-12-24T02:18:54+00:00",
  "games": [
   {
    "id": "401910149",
@@ -499,7 +499,7 @@
    "id": "401910175",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Boston Celtics",
     "nick": "Celtics",
@@ -518,7 +518,7 @@
    "id": "401910176",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Brooklyn Nets",
     "nick": "Nets",
@@ -537,7 +537,7 @@
    "id": "401910177",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Miami Heat",
     "nick": "Heat",
@@ -556,7 +556,7 @@
    "id": "401910178",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "New York Knicks",
     "nick": "Knicks",
@@ -575,7 +575,7 @@
    "id": "401910179",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Philadelphia 76ers",
     "nick": "76ers",
@@ -594,7 +594,7 @@
    "id": "401910180",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Memphis Grizzlies",
     "nick": "Grizzlies",
@@ -613,7 +613,7 @@
    "id": "401910181",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Milwaukee Bucks",
     "nick": "Bucks",
@@ -632,7 +632,7 @@
    "id": "401910182",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "New Orleans Pelicans",
     "nick": "Pelicans",
@@ -651,7 +651,7 @@
    "id": "401910183",
    "date": "2026-12-23",
    "tipoff": "2026-12-24T02:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Phoenix Suns",
     "nick": "Suns",
