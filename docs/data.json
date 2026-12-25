@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:46:20+00:00",
+ "updated": "2026-12-25T23:55:36+00:00",
  "games": [
   {
    "id": "401910169",
@@ -347,7 +347,7 @@
    "id": "401909097",
    "date": "2026-12-25",
    "tipoff": "2026-12-25T17:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "New York Knicks",
     "nick": "Knicks",
@@ -360,13 +360,13 @@
     "abbr": "SA",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png"
    },
-   "video": null
+   "video": "3BoZkHHDy7U"
   },
   {
    "id": "401909098",
    "date": "2026-12-25",
    "tipoff": "2026-12-25T19:30Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Boston Celtics",
     "nick": "Celtics",
@@ -379,13 +379,13 @@
     "abbr": "MIA",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png"
    },
-   "video": null
+   "video": "VsLFq1pOZfo"
   },
   {
    "id": "401909099",
    "date": "2026-12-25",
    "tipoff": "2026-12-25T22:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Los Angeles Lakers",
     "nick": "Lakers",
