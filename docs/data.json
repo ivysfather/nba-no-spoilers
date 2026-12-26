@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:06:32+00:00",
+ "updated": "2026-12-26T04:10:09+00:00",
  "games": [
   {
    "id": "401910169",
@@ -404,7 +404,7 @@
    "id": "401909100",
    "date": "2026-12-25",
    "tipoff": "2026-12-26T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Minnesota Timberwolves",
     "nick": "Timberwolves",
@@ -417,13 +417,13 @@
     "abbr": "OKC",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png"
    },
-   "video": null
+   "video": "rQqTppWgtF4"
   },
   {
    "id": "401909101",
    "date": "2026-12-25",
    "tipoff": "2026-12-26T03:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Golden State Warriors",
     "nick": "Warriors",
