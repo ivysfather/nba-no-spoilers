@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:53:00+00:00",
+ "updated": "2026-12-26T18:49:14+00:00",
  "games": [
   {
    "id": "401910172",
@@ -385,7 +385,7 @@
    "id": "401910187",
    "date": "2026-12-26",
    "tipoff": "2026-12-26T18:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Washington Wizards",
     "nick": "Wizards",
