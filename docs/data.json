@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:50:25+00:00",
+ "updated": "2026-12-27T23:45:59+00:00",
  "games": [
   {
    "id": "401909097",
@@ -252,7 +252,7 @@
    "id": "401910195",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T20:30Z",
-   "state": "pre",
+   "state": "post",
    "home": {
     "name": "Houston Rockets",
     "nick": "Rockets",
@@ -271,7 +271,7 @@
    "id": "401910196",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T23:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Cleveland Cavaliers",
     "nick": "Cavaliers",
@@ -290,7 +290,7 @@
    "id": "401910197",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T23:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Miami Heat",
     "nick": "Heat",
@@ -309,7 +309,7 @@
    "id": "401910198",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T23:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "New York Knicks",
     "nick": "Knicks",
@@ -328,7 +328,7 @@
    "id": "401910199",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T23:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Orlando Magic",
     "nick": "Magic",
@@ -347,7 +347,7 @@
    "id": "401910200",
    "date": "2026-12-27",
    "tipoff": "2026-12-27T23:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Sacramento Kings",
     "nick": "Kings",
