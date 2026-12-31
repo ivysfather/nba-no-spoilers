@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:44:19+00:00",
+ "updated": "2026-12-31T02:18:54+00:00",
  "games": [
   {
    "id": "401910195",
@@ -480,7 +480,7 @@
    "id": "401910220",
    "date": "2026-12-30",
    "tipoff": "2026-12-31T00:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Detroit Pistons",
     "nick": "Pistons",
@@ -499,7 +499,7 @@
    "id": "401910221",
    "date": "2026-12-30",
    "tipoff": "2026-12-31T00:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Toronto Raptors",
     "nick": "Raptors",
@@ -518,7 +518,7 @@
    "id": "401910222",
    "date": "2026-12-30",
    "tipoff": "2026-12-31T01:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Chicago Bulls",
     "nick": "Bulls",
@@ -537,7 +537,7 @@
    "id": "401910223",
    "date": "2026-12-30",
    "tipoff": "2026-12-31T02:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Phoenix Suns",
     "nick": "Suns",
@@ -556,7 +556,7 @@
    "id": "401910224",
    "date": "2026-12-30",
    "tipoff": "2026-12-31T02:00Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Utah Jazz",
     "nick": "Jazz",
