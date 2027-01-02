@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T02:30:13+00:00",
+ "updated": "2027-01-02T03:40:01+00:00",
  "games": [
   {
    "id": "401910211",
@@ -480,7 +480,7 @@
    "id": "401910236",
    "date": "2027-01-01",
    "tipoff": "2027-01-02T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Detroit Pistons",
     "nick": "Pistons",
@@ -499,7 +499,7 @@
    "id": "401910237",
    "date": "2027-01-01",
    "tipoff": "2027-01-02T00:30Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Toronto Raptors",
     "nick": "Raptors",
@@ -512,13 +512,13 @@
     "abbr": "LAC",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png"
    },
-   "video": null
+   "video": "7ARWzwNOkH4"
   },
   {
    "id": "401910238",
    "date": "2027-01-01",
    "tipoff": "2027-01-02T01:00Z",
-   "state": "in",
+   "state": "post",
    "home": {
     "name": "Milwaukee Bucks",
     "nick": "Bucks",
@@ -556,7 +556,7 @@
    "id": "401910240",
    "date": "2027-01-01",
    "tipoff": "2027-01-02T02:30Z",
-   "state": "pre",
+   "state": "in",
    "home": {
     "name": "Utah Jazz",
     "nick": "Jazz",
